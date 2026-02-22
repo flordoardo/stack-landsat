@@ -1,0 +1,25 @@
+# Ambiente virtual
+venv/
+.env
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Imagens raster (não versionar dados pesados)
+*.TIF
+*.tif
+*.vrt
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
